@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "PowerShell(npm install *)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}
