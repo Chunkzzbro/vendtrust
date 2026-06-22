@@ -1,0 +1,216 @@
+/* VendTrust Design System — canonical token set
+   Source: claude.ai/design/p/b4cf43b1-2384-4711-84d3-5cb1531389e1
+   Raw scale + semantic aliases merged from tokens/colors|typography|spacing|effects.css */
+
+:root {
+  /* ── Warm neutral scale ─────────────────────────────────── */
+  --neutral-0:   #FFFFFF;
+  --neutral-25:  #FAFAF8;
+  --neutral-50:  #F5F5F2;
+  --neutral-100: #ECECE8;
+  --neutral-200: #E1E1DB;
+  --neutral-300: #CFCFC8;
+  --neutral-400: #A8A8A0;
+  --neutral-500: #82827A;
+  --neutral-600: #5F5F58;
+  --neutral-700: #44443F;
+  --neutral-800: #2A2A28;
+  --neutral-900: #18181B;
+  --neutral-950: #0F0F11;
+
+  /* ── Brand — indigo-purple ──────────────────────────────── */
+  --indigo-50:  #F0EFFF;
+  --indigo-100: #E4E2FF;
+  --indigo-200: #C9C5FF;
+  --indigo-300: #A7A1FF;
+  --indigo-400: #837BFF;
+  --indigo-500: #635BFF;
+  --indigo-600: #4F46E5;
+  --indigo-700: #3F37C9;
+  --indigo-800: #322CA0;
+  --indigo-900: #28237D;
+
+  /* ── Status scales ──────────────────────────────────────── */
+  --success-50:  #E9F6EE;
+  --success-100: #CDEBD8;
+  --success-500: #1E875A;
+  --success-600: #176B47;
+  --success-700: #115338;
+
+  --warning-50:  #FBF1E3;
+  --warning-100: #F6E1C2;
+  --warning-500: #B7791F;
+  --warning-600: #92610F;
+  --warning-700: #6F4A0B;
+
+  --danger-50:  #FBEBEB;
+  --danger-100: #F6D2D2;
+  --danger-500: #C0362C;
+  --danger-600: #9E2820;
+  --danger-700: #7C1E18;
+
+  --info-50:  #EAF1FA;
+  --info-100: #D0E0F4;
+  --info-500: #2D6CB5;
+  --info-600: #205493;
+  --info-700: #183F6F;
+
+  /* Countdown gradient — the one allowed gradient */
+  --countdown-critical-from: #C0362C;
+  --countdown-critical-to:   #7C1E18;
+
+  /* ── Semantic surfaces ───────────────────────────────────── */
+  --surface-page:           var(--neutral-25);
+  --surface-card:           var(--neutral-0);
+  --surface-sunken:         var(--neutral-50);
+  --surface-hover:          var(--neutral-50);
+  --surface-active:         var(--neutral-100);
+  --surface-sidebar:        var(--neutral-900);
+  --surface-sidebar-hover:  rgba(255, 255, 255, 0.06);
+  --surface-sidebar-active: rgba(255, 255, 255, 0.10);
+  --surface-inverse:        var(--neutral-900);
+
+  /* ── Text ────────────────────────────────────────────────── */
+  --text-primary:          var(--neutral-900);
+  --text-secondary:        var(--neutral-600);
+  --text-tertiary:         var(--neutral-500);
+  --text-disabled:         var(--neutral-400);
+  --text-inverse:          var(--neutral-0);
+  --text-on-sidebar:       rgba(255, 255, 255, 0.92);
+  --text-on-sidebar-muted: rgba(255, 255, 255, 0.55);
+  --text-brand:            var(--indigo-600);
+  --text-link:             var(--indigo-600);
+
+  /* ── Borders ─────────────────────────────────────────────── */
+  --border-subtle:  var(--neutral-200);
+  --border-default: var(--neutral-300);
+  --border-strong:  var(--neutral-400);
+  --border-focus:   var(--indigo-500);
+  --border-sidebar: rgba(255, 255, 255, 0.08);
+
+  /* ── Brand aliases ───────────────────────────────────────── */
+  --brand:        var(--indigo-500);
+  --brand-strong: var(--indigo-600);
+  --brand-subtle: var(--indigo-50);
+  --brand-on:     var(--neutral-0);
+
+  /* ── Status semantic triplets (bg / dot / fg) ────────────── */
+  --status-success-bg:  var(--success-50);
+  --status-success-dot: var(--success-500);
+  --status-success-fg:  var(--success-700);
+
+  --status-warning-bg:  var(--warning-50);
+  --status-warning-dot: var(--warning-500);
+  --status-warning-fg:  var(--warning-700);
+
+  --status-danger-bg:   var(--danger-50);
+  --status-danger-dot:  var(--danger-500);
+  --status-danger-fg:   var(--danger-700);
+
+  --status-info-bg:     var(--info-50);
+  --status-info-dot:    var(--info-500);
+  --status-info-fg:     var(--info-700);
+
+  --status-neutral-bg:  var(--neutral-100);
+  --status-neutral-dot: var(--neutral-500);
+  --status-neutral-fg:  var(--neutral-700);
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 3px rgba(99, 91, 255, 0.30);
+
+  /* ── Typography ──────────────────────────────────────────── */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* Type scale */
+  --text-2xs:  11px;
+  --text-xs:   12px;
+  --text-sm:   13px;
+  --text-base: 14px;
+  --text-md:   15px;
+  --text-lg:   16px;
+  --text-xl:   18px;
+  --text-2xl:  22px;
+  --text-3xl:  28px;
+  --text-4xl:  34px;
+  --text-5xl:  44px;
+
+  /* Line heights */
+  --leading-tight:   1.2;
+  --leading-snug:    1.35;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.65;
+
+  /* Letter spacing */
+  --tracking-tighter: -0.02em;
+  --tracking-tight:   -0.01em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.02em;
+  --tracking-caps:    0.06em;
+
+  /* Semantic type roles */
+  --type-display:     var(--weight-semibold) var(--text-4xl)/var(--leading-tight) var(--font-sans);
+  --type-h1:          var(--weight-semibold) var(--text-3xl)/var(--leading-tight) var(--font-sans);
+  --type-h2:          var(--weight-semibold) var(--text-2xl)/var(--leading-snug) var(--font-sans);
+  --type-h3:          var(--weight-semibold) var(--text-xl)/var(--leading-snug) var(--font-sans);
+  --type-body:        var(--weight-regular) var(--text-base)/var(--leading-normal) var(--font-sans);
+  --type-body-strong: var(--weight-semibold) var(--text-base)/var(--leading-normal) var(--font-sans);
+  --type-label:       var(--weight-medium) var(--text-sm)/var(--leading-snug) var(--font-sans);
+  --type-caption:     var(--weight-regular) var(--text-xs)/var(--leading-snug) var(--font-sans);
+  --type-mono:        var(--weight-medium) var(--text-sm)/var(--leading-normal) var(--font-mono);
+
+  /* ── Spacing (4pt grid) ──────────────────────────────────── */
+  --space-0:  0px;
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Layout */
+  --sidebar-width:    248px;
+  --topbar-height:    56px;
+  --content-max:      1280px;
+  --container-gutter: 32px;
+
+  /* ── Effects ─────────────────────────────────────────────── */
+  /* Corner radii — hard ceiling 8px for surfaces */
+  --radius-none: 0px;
+  --radius-sm:   3px;
+  --radius-md:   6px;
+  --radius-lg:   8px;
+  --radius-pill: 999px;
+
+  /* Border widths */
+  --border-width:        1px;
+  --border-width-strong: 1.5px;
+
+  /* Shadows — capped at 0 1px 3px rgba(0,0,0,0.1) */
+  --shadow-none:    none;
+  --shadow-xs:      0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm:      0 1px 3px rgba(0, 0, 0, 0.10);
+  --shadow-overlay: 0 1px 3px rgba(0, 0, 0, 0.10), 0 8px 24px rgba(0, 0, 0, 0.08);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --duration-slow: 260ms;
+
+  /* Z layers */
+  --z-sticky:  100;
+  --z-overlay: 1000;
+  --z-toast:   1100;
+}
