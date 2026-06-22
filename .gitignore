@@ -1,0 +1,37 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Next.js build output
+.next
+out
+
+# Turbo cache
+.turbo
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Environment files — never commit secrets
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Editor / OS / Claude Code session data
+.DS_Store
+Thumbs.db
+.idea
+.vscode/settings.json
+.claude/
+
+# Test coverage
+coverage
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Docs — design specs and learning materials stay local only
+docs/
